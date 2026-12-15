@@ -1,0 +1,6 @@
+{
+  "name": "Wiyn Finance",
+  "description": "Personal Finance & Savings Tracker for managing income, expenses, savings targets, recurring bills, and automatic financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
